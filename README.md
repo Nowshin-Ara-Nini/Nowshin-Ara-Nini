@@ -1,6 +1,6 @@
 <!-- HEADER: 3D animated hero (assets/hero-3d.gif) -->
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/Nowshin-Ara-Nini/Nowshin-Ara-Nini/main/assets/hero-3d.gif" alt="Nowshin Ara Nini: rotating 3D neural network banner"/>
+<img width="100%" src="assets/hero-3d.gif" alt="Nowshin Ara Nini: rotating 3D neural network banner"/>
 </div>
 
 <div align="center">
@@ -13,21 +13,22 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Nowshin-Ara-Nini/Nowshin-Ara-Nini/main/assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 👩‍💻 About Me
 
 ```python
 class NowshinAraNini:
-    role       = "Final-Year CS Student @ BRAC University"
-    focus      = ["Machine Learning", "NLP & Document AI", "Data Science", "Business Analytics"]
-    building   = "AI-Powered Smart Tax Assistant for SMEs (undergraduate thesis)"
-    learning   = ["Advanced Machine Learning"]
-    believes   = "A model is only useful if people can trust and understand its decisions."
-    reach_me   = "nowshinaranini@gmail.com"
+    role     = "Final-Year CS Student @ BRAC University"
+    focus    = ["Machine Learning", "NLP & Document AI",
+                "Data Science", "Business Analytics"]
+    building = "AI-Powered Smart Tax Assistant for SMEs"
+    learning = ["Advanced Machine Learning"]
+    believes = "Models should be trustworthy and explainable."
+    reach_me = "nowshinaranini@gmail.com"
 ```
 
-<img src="https://raw.githubusercontent.com/Nowshin-Ara-Nini/Nowshin-Ara-Nini/main/assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🔭 What I'm Up To
 
@@ -37,7 +38,7 @@ class NowshinAraNini:
 | 📚 **Learning** | Advanced Machine Learning |
 | 🎯 **Looking for** | Data science, ML and analytics roles where I can turn data into decisions |
 
-<img src="https://raw.githubusercontent.com/Nowshin-Ara-Nini/Nowshin-Ara-Nini/main/assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🚀 Featured Projects
 
@@ -124,7 +125,7 @@ A classification model that predicts travel agency types.
 
 > 📂 More work lives in my [repositories](https://github.com/Nowshin-Ara-Nini?tab=repositories).
 
-<img src="https://raw.githubusercontent.com/Nowshin-Ara-Nini/Nowshin-Ara-Nini/main/assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack
 
@@ -162,15 +163,15 @@ A classification model that predicts travel agency types.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
-<img src="https://raw.githubusercontent.com/Nowshin-Ara-Nini/Nowshin-Ara-Nini/main/assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🧊 My Contributions in 3D
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/Nowshin-Ara-Nini/Nowshin-Ara-Nini/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
 </div>
 
-<img src="https://raw.githubusercontent.com/Nowshin-Ara-Nini/Nowshin-Ara-Nini/main/assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 📊 GitHub Stats
 
@@ -185,7 +186,7 @@ A classification model that predicts travel agency types.
 
 </div>
 
-<img src="https://raw.githubusercontent.com/Nowshin-Ara-Nini/Nowshin-Ara-Nini/main/assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 🤝 Let's Connect
 
