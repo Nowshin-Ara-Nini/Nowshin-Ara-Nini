@@ -3,9 +3,9 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=720&lines=Final-Year+CS+Student+%40+BRAC+University;Machine+Learning+%C2%B7+NLP+%C2%B7+Data+Science;I+build+models+that+explain+themselves;Open+to+Data+Science+%26+ML+opportunities)](https://github.com/Nowshin-Ara-Nini)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=720&lines=Final-Year+CS+Student+%40+BRAC+University;Machine+Learning+%C2%B7+NLP+%C2%B7+Data+Science;I+teach+computers+to+read+math+drawn+in+mid-air;Building+an+AI-Powered+Tax+Assistant+for+SMEs;Open+to+Data+Science+%26+ML+opportunities)](https://github.com/Nowshin-Ara-Nini)
 
-![Location](https://img.shields.io/badge/BRAC_University-Final_Year_BSc_CSE-6D28D9?style=for-the-badge)
+![University](https://img.shields.io/badge/BRAC_University-Final_Year_BSc_CSE-6D28D9?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-ML_%7C_NLP_%7C_Analytics-0EA5E9?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Open_to-Internships_%26_Entry--Level_Roles-22C55E?style=for-the-badge)
 
@@ -19,7 +19,7 @@
 class NowshinAraNini:
     role       = "Final-Year CS Student @ BRAC University"
     focus      = ["Machine Learning", "NLP & Document AI", "Data Science", "Business Analytics"]
-    building   = "An invoice-intelligence pipeline for VDS/TDS tax compliance (undergrad thesis)"
+    building   = "AI-Powered Smart Tax Assistant for SMEs (undergraduate thesis)"
     learning   = ["Advanced Machine Learning", "Data Structures & Algorithms"]
     believes   = "A model is only useful if people can trust and understand its decisions."
     reach_me   = "nowshinaranini@gmail.com"
@@ -31,10 +31,9 @@ class NowshinAraNini:
 
 | | |
 |---|---|
-| 🔬 **Thesis** | Automated invoice classification for tax compliance, using NLP + document AI |
-| 🧪 **Research** | Interpretable ML for earthquake building-damage assessment |
-| 🖼️ **Coursework** | Joint segmentation + classification with U-Net and Attention U-Net |
+| 🔬 **Thesis** | AI-Powered Smart Tax Assistant for SMEs |
 | 📚 **Learning** | Advanced ML · DSA |
+| 🎯 **Looking for** | Data science, ML and analytics roles where I can turn data into decisions |
 
 ---
 
@@ -42,14 +41,26 @@ class NowshinAraNini:
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
-### 🧾 Invoice Classification for VDS/TDS Compliance
+### 🧾 AI-Powered Smart Tax Assistant for SMEs
 **Undergraduate Thesis**
 
-An end-to-end pipeline that reads scanned invoices and decides how they should be treated for tax compliance, with a confidence-based decision layer.
+An AI assistant that helps small and medium enterprises with VDS/TDS tax compliance. It reads scanned invoices, extracts the key fields and classifies them, using a confidence-based decision layer.
 
 `SBERT` `FAISS` `PaddleOCR` `LayoutLMv3` `Python`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ✋ [AirMath Solver](https://github.com/Nowshin-Ara-Nini/AirMath_Solver)
+**Computer Vision**
+
+A real-time, touchless math solver. Draw equations in mid-air with your fingertip in front of a webcam, and it tracks your hand, reads the expression and solves it instantly.
+
+`Python` `PyTorch` `OpenCV` `MediaPipe` `SymPy`
 
 </td>
 <td width="50%" valign="top">
@@ -57,35 +68,23 @@ An end-to-end pipeline that reads scanned invoices and decides how they should b
 ### 🌏 Interpretable ML for Earthquake Damage
 **Research Project**
 
-Predicts building damage severity from pre-earthquake structural data (2015 Gorkha, Nepal) and shows *which* structural factors drive vulnerability.
+Predicts five-class building damage grades for 762,106 buildings from the 2015 Gorkha earthquake, using only pre-earthquake structural data. Geographic hold-out validation showed that location IDs only look useful because of leakage: macro F1 fell from 0.327 to 0.287 under an honest split.
 
-`Python` `Interpretable ML` `Multi-class Classification`
+`Python` `XGBoost` `SHAP` `scikit-learn`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🐾 Joint Segmentation + Classification
-**Computer Vision**
+### 🧮 Invoice Processing & Tax-Rate Classification
+**Document AI Pipeline**
 
-U-Net and Attention U-Net on the Oxford-IIIT Pets dataset, with a classifier head trained jointly alongside segmentation.
+An end-to-end pipeline over a synthetic dataset of 6,223 invoice images. It simulates scan degradation, restores the images, runs OCR and layout analysis, and maps each invoice to the right VDS/TDS rate under Bangladesh's NBR rules.
 
-`Python` `U-Net` `Attention U-Net` `Deep Learning`
-
-</td>
-<td width="50%" valign="top">
-
-### 🏠 Kaggle House Prices
-**Stacking Ensemble**
-
-Out-of-fold stacking of Ridge, Lasso, ElasticNet, XGBoost, CatBoost, LightGBM and GBR. Public leaderboard score around **0.121**.
-
-`scikit-learn` `XGBoost` `CatBoost` `LightGBM`
+`PaddleOCR` `Tesseract` `OpenCV` `Jinja2` `Python`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 📈 Smart Inventory Demand Forecasting
@@ -96,36 +95,26 @@ Forecasts product demand from retail sales data to support smarter inventory dec
 `Python` `Pandas` `Forecasting`
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 AI Dependence
+**Research / Data Project**
+
+A project on AI dependence. Details and code are in the repo.
+
+`Python`
+
+</td>
 <td width="50%" valign="top">
 
 ### ✈️ Travel Agency Prediction
 **Machine Learning**
 
-A classification model that predicts travel agency types from booking data.
+A classification model that predicts travel agency types.
 
 `Python` `Pandas` `Classification`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💊 MediPharma
-**Web Platform**
-
-A medicine marketplace for streamlined pharmaceutical purchasing.
-
-`Web` `Marketplace`
-
-</td>
-<td width="50%" valign="top">
-
-### 🍽️ Foodlane
-**Live Website**
-
-A food website you can try right now: [foodlane.nowshinaranini.workers.dev](https://foodlane.nowshinaranini.workers.dev/)
-
-`HTML` `CSS` `JavaScript`
 
 </td>
 </tr>
@@ -144,14 +133,18 @@ A food website you can try right now: [foodlane.nowshinaranini.workers.dev](http
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Machine Learning & NLP**
+**Machine Learning, Vision & NLP**
 
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![SymPy](https://img.shields.io/badge/SymPy-3B5526?style=for-the-badge&logo=sympy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge)
-![LightGBM](https://img.shields.io/badge/LightGBM-02A676?style=for-the-badge)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logoColor=black)
+![SHAP](https://img.shields.io/badge/SHAP-FF0051?style=for-the-badge)
 ![SBERT](https://img.shields.io/badge/SBERT-6D28D9?style=for-the-badge)
 ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
+![PaddleOCR](https://img.shields.io/badge/PaddleOCR-2932E1?style=for-the-badge)
 ![LayoutLMv3](https://img.shields.io/badge/LayoutLMv3-FF9D00?style=for-the-badge&logo=huggingface&logoColor=black)
 
 **Data & Analytics**
