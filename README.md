@@ -34,7 +34,7 @@ class NowshinAraNini:
 
 | | |
 |---|---|
-| 🔬 **Thesis** | AI-Powered Smart Tax Assistant for SMEs |
+|
 | 📚 **Learning** | Advanced Machine Learning |
 | 🎯 **Looking for** | Data science, ML and analytics roles where I can turn data into decisions |
 
