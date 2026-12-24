@@ -36,7 +36,6 @@ class NowshinAraNini:
 |---|---|
 |
 | 📚 **Learning** | Advanced Machine Learning |
-
 | 🎯 **Looking for** | Data science, ML and analytics roles where I can turn data into decisions |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -45,9 +44,8 @@ class NowshinAraNini:
 
 <table>
 <tr>
-<td colspan="2" valign="top">
 
-
+<td width="50%" valign="top">
 
 ### ✋ [AirMath Solver](https://github.com/Nowshin-Ara-Nini/AirMath_Solver)
 **Computer Vision**
