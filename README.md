@@ -36,6 +36,7 @@ class NowshinAraNini:
 |---|---|
 |
 | 📚 **Learning** | Advanced Machine Learning |
+
 | 🎯 **Looking for** | Data science, ML and analytics roles where I can turn data into decisions |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -46,17 +47,7 @@ class NowshinAraNini:
 <tr>
 <td colspan="2" valign="top">
 
-### 🧾 AI-Powered Smart Tax Assistant for SMEs
-**Undergraduate Thesis**
 
-An AI assistant that helps small and medium enterprises with VDS/TDS tax compliance. It reads scanned invoices, extracts the key fields and classifies them, using a confidence-based decision layer.
-
-`SBERT` `FAISS` `PaddleOCR` `LayoutLMv3` `Python`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 
 ### ✋ [AirMath Solver](https://github.com/Nowshin-Ara-Nini/AirMath_Solver)
 **Computer Vision**
